@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ink &amp; Art</title>
+  <meta name="description" content="Ink &amp; Art is an independent studio for illustration, graphic design and web development, with a blog on how the work gets made.">
+  <meta name="theme-color" content="#A2B4A7">
+  <link rel="icon" href="assets/logo-crop.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&family=Caveat+Brush&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="Ink &amp; Art, home">
+        <img src="assets/logo-crop.png" alt="Ink &amp; Art" width="148" height="115">
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        <span class="sr">Menu</span>
+      </button>
+      <nav id="nav" class="nav" aria-label="Main">
+        <ul>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a class="btn btn--small" href="#contact">Start a project</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <h1 id="hero-title" class="display">
+          <span class="line"><span>Illustration,</span></span>
+          <span class="line"><span>graphic design</span></span>
+          <span class="line"><span>and websites</span></span>
+          <span class="line"><span>drawn by hand.</span></span>
+        </h1>
+        <p class="lede">We sketch every project on paper first, then turn it into brand identities, illustrated series and fast, accessible websites.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#work">See the work</a>
+          <a class="btn btn--ghost" href="#blog">Read the blog</a>
+        </div>
+        <p class="note">Booking new projects from January 2027.</p>
+      </div>
+      <div class="hero__logo">
+        <img src="assets/logo-crop.png" alt="Ink &amp; Art logo: an open book with a glowing light bulb above it" width="740" height="575">
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section wrap" id="work" aria-labelledby="work-title">
+      <div class="section__head">
+        <h2 id="work-title" class="display">Selected work</h2>
+        <p class="section__intro">Six recent projects across our three disciplines. Open any one for the brief and what we made.</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter projects by discipline">
+        <button class="chip" data-filter="all" aria-pressed="true">All</button>
+        <button class="chip" data-filter="illustration" aria-pressed="false">Illustration</button>
+        <button class="chip" data-filter="design" aria-pressed="false">Graphic design</button>
+        <button class="chip" data-filter="web" aria-pressed="false">Web development</button>
+      </div>
+      <p class="count" id="count" aria-live="polite">Showing 6 of 6 projects</p>
+
+      <ul class="sheet" id="sheet">
+
+        <li data-cat="illustration">
+          <button class="tile" data-kind="project"
+                  data-title="Night Market" data-cat-label="Illustration" data-year="2026"
+                  data-role="Poster and six spot illustrations"
+                  data-text="A city festival commissioned a poster for its after-dark food market. We drew the street from above, then lit it with paper lanterns so the crowd would find the stalls before reading a word. The six spot illustrations later became wayfinding signs.">
+            <figure>
+              <svg viewBox="0 0 400 300" role="img" aria-label="Illustration of a night market with hanging lanterns above striped stalls">
+                <rect width="400" height="300" fill="#2E3B32"/>
+                <path d="M-10 46 Q100 92 200 46 T410 46" fill="none" stroke="#F7EFDB" stroke-width="2"/>
+                <g fill="#F7EFDB" stroke="#030303" stroke-width="2">
+                  <ellipse cx="48" cy="84" rx="16" ry="20"/><ellipse cx="116" cy="94" rx="14" ry="18"/>
+                  <ellipse cx="200" cy="74" rx="18" ry="22"/><ellipse cx="288" cy="92" rx="14" ry="18"/>
+                  <ellipse cx="352" cy="80" rx="16" ry="20"/>
+                </g>
+                <g stroke="#F7EFDB" stroke-width="2"><path d="M48 64v-12M116 76v-14M200 52v-12M288 74v-14M352 60v-12"/></g>
+                <g>
+                  <rect x="20" y="170" width="100" height="90" fill="#869287"/>
+                  <path d="M12 170h116l-10-34H22z" fill="#F7EFDB"/>
+                  <path d="M36 136l-6 34M62 136l-2 34M88 136v34M114 136l4 34" stroke="#869287" stroke-width="9"/>
+                  <rect x="150" y="186" width="100" height="74" fill="#C8CFC0"/>
+                  <path d="M142 186h116l-10-30H152z" fill="#869287"/>
+                  <path d="M166 156l-4 30M192 156l-2 30M218 156v30M244 156l4 30" stroke="#F7EFDB" stroke-width="9"/>
+                  <rect x="280" y="166" width="100" height="94" fill="#869287"/>
+                  <path d="M272 166h116l-10-34H282z" fill="#F7EFDB"/>
+                  <path d="M296 132l-6 34M322 132l-2 34M348 132v34M374 132l4 34" stroke="#869287" stroke-width="9"/>
+                </g>
+                <rect y="260" width="400" height="40" fill="#030303"/>
+                <g fill="#F7EFDB"><circle cx="70" cy="282" r="5"/><circle cx="170" cy="280" r="5"/><circle cx="240" cy="284" r="5"/><circle cx="330" cy="280" r="5"/></g>
+              </svg>
+              <figcaption>
+                <span class="tile__title">Night Market</span>
+                <span class="tile__meta">Illustration, 2026</span>
+              </figcaption>
+            </figure>
+          </button>
+        </li>
+
+        <li data-cat="design">
+          <button class="tile" data-kind="project"
+                  data-title="Tidewater Coffee" data-cat-label="Graphic design" data-year="2026"
+                  data-role="Logo, menu boards and cup sleeves"
+                  data-text="Tidewater roasts beans in a former boat shed. The mark pairs a rising tide line with a coffee cup so the shop reads clearly from across the street, and the type was hand-lettered to sit comfortably beside chalkboard menus.">
+            <figure>
+              <svg viewBox="0 0 400 300" role="img" aria-label="Tidewater Coffee identity with a round wave mark and wordmark">
+                <rect width="400" height="300" fill="#F7EFDB"/>
+                <circle cx="200" cy="124" r="78" fill="#030303"/>
+                <path d="M130 124q17-16 35 0t35 0 35 0 35 0v40a78 78 0 0 1-140 0z" fill="#A2B4A7" transform="translate(0,-4)"/>
+                <path d="M130 144q17-14 35 0t35 0 35 0 35 0" fill="none" stroke="#F7EFDB" stroke-width="4" stroke-linecap="round"/>
+                <path d="M160 96h80v26a40 40 0 0 1-80 0z" fill="#F7EFDB"/>
+                <path d="M240 104h12a12 12 0 0 1 0 24h-14" fill="none" stroke="#F7EFDB" stroke-width="6"/>
+                <text x="200" y="250" text-anchor="middle" class="art-type" font-size="46" fill="#030303">Tidewater</text>
+                <text x="200" y="278" text-anchor="middle" font-size="15" fill="#2E3B32" font-family="Bricolage Grotesque, sans-serif">Roasted at the boat shed</text>
+              </svg>
+              <figcaption>
+                <span class="tile__title">Tidewater Coffee</span>
+                <span class="tile__meta">Graphic design, 2026</span>
+              </figcaption>
+            </figure>
+          </button>
+        </li>
+
+        <li data-cat="web">
+          <button class="tile" data-kind="project"
+                  data-title="Lumen Library" data-cat-label="Web development" data-year="2026"
+                  data-role="Design system, front end and catalogue search"
+                  data-text="A neighbourhood library network needed a catalogue people could search from a phone on the bus. We built a plain HTML and CSS front end with one small script for search, scored 100 on accessibility audits, and loads in under two seconds on a slow connection.">
+            <figure>
+              <svg viewBox="0 0 400 300" role="img" aria-label="Website mockup for Lumen Library with a search bar and book cards">
+                <rect width="400" height="300" fill="#869287"/>
+                <rect x="30" y="28" width="340" height="244" rx="10" fill="#F7EFDB" stroke="#030303" stroke-width="2.5"/>
+                <path d="M30 38a10 10 0 0 1 10-10h320a10 10 0 0 1 10 10v16H30z" fill="#030303"/>
+                <g fill="#F7EFDB"><circle cx="46" cy="41" r="4"/><circle cx="60" cy="41" r="4"/><circle cx="74" cy="41" r="4"/></g>
+                <text x="50" y="92" font-size="26" class="art-type" fill="#030303">Find your next read</text>
+                <rect x="50" y="108" width="240" height="30" rx="15" fill="#fff" stroke="#030303" stroke-width="2"/>
+                <circle cx="268" cy="123" r="7" fill="none" stroke="#030303" stroke-width="2"/><path d="M273 128l7 7" stroke="#030303" stroke-width="2"/>
+                <rect x="298" y="108" width="52" height="30" rx="15" fill="#030303"/>
+                <g stroke="#030303" stroke-width="2">
+                  <rect x="50" y="158" width="68" height="94" rx="4" fill="#A2B4A7"/>
+                  <rect x="132" y="158" width="68" height="94" rx="4" fill="#C8CFC0"/>
+                  <rect x="214" y="158" width="68" height="94" rx="4" fill="#869287"/>
+                  <rect x="296" y="158" width="54" height="94" rx="4" fill="#A2B4A7"/>
+                </g>
+                <g stroke="#030303" stroke-width="2" stroke-linecap="round"><path d="M62 180h44M62 192h30M144 180h44M144 192h26M226 180h44M226 192h34M306 180h34"/></g>
+              </svg>
+              <figcaption>
+                <span class="tile__title">Lumen Library</span>
+                <span class="tile__meta">Web development, 2026</span>
+              </figcaption>
+            </figure>
+          </button>
+        </li>
+
+        <li data-cat="illustration">
+          <button class="tile" data-kind="project"
+                  data-title="Small Birds of the Delta" data-cat-label="Illustration" data-year="2025"
+                  data-role="Twenty-four plates for a field guide"
+                  data-text="A naturalist society asked for a field guide that beginners would actually carry. Each bird is drawn in brush pen at actual size, with one clear mark to look for, so a reader can match the page to the branch in front of them.">
+            <figure>
+              <svg viewBox="0 0 400 300" role="img" aria-label="Illustration of three small birds perched on a branch">
+                <rect width="400" height="300" fill="#C8CFC0"/>
+                <path d="M0 190Q100 170 200 186T400 176" fill="none" stroke="#030303" stroke-width="5" stroke-linecap="round"/>
+                <g stroke="#030303" stroke-width="2.5" stroke-linejoin="round">
+                  <g transform="translate(70,100)">
+                    <ellipse cx="30" cy="52" rx="34" ry="28" fill="#F7EFDB"/><circle cx="58" cy="28" r="17" fill="#F7EFDB"/>
+                    <path d="M72 24l16 6-16 6z" fill="#030303"/><path d="M-2 56L-24 74 8 70z" fill="#869287"/>
+                    <circle cx="62" cy="25" r="2.5" fill="#030303"/><path d="M20 50q14 10 26-4" fill="none"/>
+                    <path d="M26 80v10M40 80v10" fill="none"/>
+                  </g>
+                  <g transform="translate(180,86)">
+                    <ellipse cx="30" cy="52" rx="30" ry="32" fill="#A2B4A7"/><circle cx="26" cy="22" r="17" fill="#A2B4A7"/>
+                    <path d="M10 18l-16 6 16 6z" fill="#030303"/><path d="M58 62l26 14-30 -4z" fill="#F7EFDB"/>
+                    <circle cx="22" cy="20" r="2.5" fill="#030303"/><path d="M26 84v12M40 84v12" fill="none"/>
+                  </g>
+                  <g transform="translate(290,112) scale(.85)">
+                    <ellipse cx="30" cy="52" rx="30" ry="26" fill="#869287"/><circle cx="54" cy="30" r="15" fill="#869287"/>
+                    <path d="M67 28l14 5-14 5z" fill="#030303"/><path d="M2 58L-18 74 8 72z" fill="#F7EFDB"/>
+                    <circle cx="58" cy="27" r="2.5" fill="#030303"/><path d="M26 76v14M38 76v14" fill="none"/>
+                  </g>
+                </g>
+                <g stroke="#030303" stroke-width="2" stroke-linecap="round" fill="#F7EFDB"><path d="M300 236c14-12 30-8 36 6-14 10-30 8-36-6z"/><path d="M60 232c14-12 30-8 36 6-14 10-30 8-36-6z"/></g>
+              </svg>
+              <figcaption>
+                <span class="tile__title">Small Birds of the Delta</span>
+                <span class="tile__meta">Illustration, 2025</span>
+              </figcaption>
+            </figure>
+          </button>
+        </li>
+
+        <li data-cat="design">
+          <button class="tile" data-kind="project"
+                  data-title="Paper &amp; Pine" data-cat-label="Graphic design" data-year="2025"
+                  data-role="Packaging system for a stationery brand"
+                  data-text="Paper &amp; Pine sells notebooks and pens. We designed one box structure that scales from a single pencil to a boxed set, and let the printed pine pattern run across all the flaps so every shelf stack looks like a small forest.">
+            <figure>
+              <svg viewBox="0 0 400 300" role="img" aria-label="Packaging mockup of a stationery box with a pine tree pattern">
+                <rect width="400" height="300" fill="#869287"/>
+                <ellipse cx="200" cy="262" rx="130" ry="14" fill="#030303" opacity=".18"/>
+                <path d="M200 70l130 50v100l-130 48z" fill="#C8CFC0" stroke="#030303" stroke-width="2.5" stroke-linejoin="round"/>
+                <path d="M200 70L70 120v100l130 48z" fill="#F7EFDB" stroke="#030303" stroke-width="2.5" stroke-linejoin="round"/>
+                <path d="M70 120L200 170l130-50" fill="none" stroke="#030303" stroke-width="2.5" stroke-linejoin="round"/>
+                <path d="M200 170v98" stroke="#030303" stroke-width="2.5"/>
+                <g fill="#030303">
+                  <path d="M120 238l-14-26h9l-12-24h8l-10-20 20 20h-6l14 24h-7z" transform="translate(-6,0)"/>
+                  <path d="M150 250l-14-26h9l-12-24h8l-10-20 20 20h-6l14 24h-7z" transform="translate(-2,-8)"/>
+                </g>
+                <text x="135" y="162" text-anchor="middle" font-size="22" class="art-type" fill="#030303" transform="rotate(20 135 162)">Paper &amp; Pine</text>
+                <g fill="#A2B4A7" stroke="#030303" stroke-width="2"><path d="M250 200l16-6v42l-16 6z"/><path d="M278 190l16-6v40l-16 6z"/></g>
+              </svg>
+              <figcaption>
+                <span class="tile__title">Paper &amp; Pine</span>
+                <span class="tile__meta">Graphic design, 2025</span>
+              </figcaption>
+            </figure>
+          </button>
+        </li>
+
+        <li data-cat="web">
+          <button class="tile" data-kind="project"
+                  data-title="Saffron &amp; Salt" data-cat-label="Web development" data-year="2025"
+                  data-role="Brand site with online table booking"
+                  data-text="A family restaurant wanted bookings to come straight to the kitchen, not through a third-party app. We built a one-page site with a menu that updates from a spreadsheet and a booking form that sends a plain email to the host stand.">
+            <figure>
+              <svg viewBox="0 0 400 300" role="img" aria-label="Website mockup for a restaurant with a plate illustration and a booking button">
+                <rect width="400" height="300" fill="#A2B4A7"/>
+                <rect x="30" y="28" width="340" height="244" rx="10" fill="#F7EFDB" stroke="#030303" stroke-width="2.5"/>
+                <path d="M30 38a10 10 0 0 1 10-10h320a10 10 0 0 1 10 10v16H30z" fill="#030303"/>
+                <g fill="#F7EFDB"><circle cx="46" cy="41" r="4"/><circle cx="60" cy="41" r="4"/><circle cx="74" cy="41" r="4"/></g>
+                <text x="52" y="104" font-size="32" class="art-type" fill="#030303">Saffron</text>
+                <text x="52" y="136" font-size="32" class="art-type" fill="#030303">&amp; Salt</text>
+                <g stroke="#030303" stroke-width="2" stroke-linecap="round"><path d="M52 158h110M52 172h90M52 186h100"/></g>
+                <rect x="52" y="208" width="104" height="32" rx="12" fill="#030303"/>
+                <path d="M72 224h64" stroke="#F7EFDB" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="282" cy="160" r="68" fill="#C8CFC0" stroke="#030303" stroke-width="2.5"/>
+                <circle cx="282" cy="160" r="46" fill="#F7EFDB" stroke="#030303" stroke-width="2"/>
+                <g fill="#869287" stroke="#030303" stroke-width="2"><circle cx="268" cy="150" r="9"/><circle cx="294" cy="166" r="11"/><circle cx="276" cy="178" r="7"/></g>
+              </svg>
+              <figcaption>
+                <span class="tile__title">Saffron &amp; Salt</span>
+                <span class="tile__meta">Web development, 2025</span>
+              </figcaption>
+            </figure>
+          </button>
+        </li>
+      </ul>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 id="services-title" class="display">What we make</h2>
+          <p class="section__intro">Three disciplines, one studio. You can hire us for one, or let them work together.</p>
+        </div>
+
+        <div class="service">
+          <h3 class="display">Illustration</h3>
+          <p>Editorial images, book and packaging art, posters and spot drawings. Drawn in ink and brush pen, then cleaned up digitally so they print and scale well.</p>
+          <ul class="ticks"><li>Concept sketches</li><li>Final artwork in layered files</li><li>Print and screen versions</li></ul>
+        </div>
+        <div class="service">
+          <h3 class="display">Graphic design</h3>
+          <p>Logos, identities and the everyday material around them: menus, labels, social templates and printed pieces that all look like they belong together.</p>
+          <ul class="ticks"><li>Logo and lettering</li><li>Colour and type guidance</li><li>Print-ready files</li></ul>
+        </div>
+        <div class="service">
+          <h3 class="display">Web development</h3>
+          <p>Fast, accessible websites built with HTML, CSS and JavaScript, and only the tools a project needs. You get clean code your next developer can read.</p>
+          <ul class="ticks"><li>Design and build in one place</li><li>Works on every screen size</li><li>Checked for keyboard and screen reader use</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section class="section wrap" id="blog" aria-labelledby="blog-title">
+      <div class="section__head">
+        <h2 id="blog-title" class="display">The Ink &amp; Art blog</h2>
+        <p class="section__intro">Notes on drawing, design and building for the web, written while the work is still fresh.</p>
+      </div>
+
+      <div class="blog">
+        <article class="post post--lead">
+          <button class="post__btn" data-kind="post"
+                  data-title="Why we sketch the layout before opening any software" data-cat-label="Process" data-year="18 December 2026" data-role="6 min read"
+                  data-text="A page drawn in pencil can be thrown away in thirty seconds, which makes it the cheapest place to be wrong. In this post we walk through how a rough three-box sketch on paper settled the hierarchy of the Lumen Library homepage before any code existed, and why we now insist on one sketch session before every design review.">
+            <span class="post__tag">Process</span>
+            <h3 class="display">Why we sketch the layout before opening any software</h3>
+            <p>A page drawn in pencil can be thrown away in thirty seconds. That makes it the cheapest place to be wrong.</p>
+            <span class="post__meta">18 December 2026 &middot; 6 min read</span>
+          </button>
+        </article>
+
+        <ul class="post-list">
+          <li class="post">
+            <button class="post__btn" data-kind="post"
+                    data-title="Choosing type for a site that must load in two seconds" data-cat-label="Web development" data-year="4 December 2026" data-role="5 min read"
+                    data-text="Web fonts are often the heaviest part of a simple page. We compare system stacks, variable fonts and subsetting on a real project, show the load times for each, and explain how we picked a single variable family that kept the page under two seconds on a slow phone connection.">
+              <span class="post__tag">Web development</span>
+              <h3>Choosing type for a site that must load in two seconds</h3>
+              <span class="post__meta">4 December 2026 &middot; 5 min read</span>
+            </button>
+          </li>
+          <li class="post">
+            <button class="post__btn" data-kind="post"
+                    data-title="Five lessons from a ruined sketchbook" data-cat-label="Illustration" data-year="20 November 2026" data-role="4 min read"
+                    data-text="We spilled ink across the middle of a sketchbook and kept drawing anyway. The pages that survived taught us to leave white space, to commit to a line, and to stop fixing what already works. Here are the five lessons, with the drawings that prove them.">
+              <span class="post__tag">Illustration</span>
+              <h3>Five lessons from a ruined sketchbook</h3>
+              <span class="post__meta">20 November 2026 &middot; 4 min read</span>
+            </button>
+          </li>
+          <li class="post">
+            <button class="post__btn" data-kind="post"
+                    data-title="Building a colour palette from one logo" data-cat-label="Graphic design" data-year="6 November 2026" data-role="5 min read"
+                    data-text="A good palette can come from a single image. We show how to sample the key colours from a logo, name them, check contrast between every pair, and turn the result into a handful of design tokens that a whole website can use without drifting off-brand.">
+              <span class="post__tag">Graphic design</span>
+              <h3>Building a colour palette from one logo</h3>
+              <span class="post__meta">6 November 2026 &middot; 5 min read</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+
+      <form class="newsletter sticker" id="newsletter" novalidate>
+        <div>
+          <h3 class="display">Get new posts by email</h3>
+          <p>One short email when we publish. No tracking, and you can leave any time.</p>
+        </div>
+        <div class="field-row">
+          <label class="sr" for="news-email">Email address</label>
+          <input id="news-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          <button class="btn" type="submit">Subscribe</button>
+        </div>
+        <p class="form-msg" id="news-msg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="wrap about__grid">
+        <div>
+          <h2 id="about-title" class="display">A small studio that still draws on paper</h2>
+        </div>
+        <div class="about__text">
+          <p>Ink &amp; Art started as a sketchbook habit and grew into a studio that blends illustration, graphic design and web development. We keep the team small so the person you brief is the person who draws and builds your project.</p>
+          <p>Every project follows the same path: we listen, sketch on paper, share rough ideas early, then refine one direction until it is ready to ship. You see work in progress at every step, never a surprise at the end.</p>
+          <p class="about__sign">Based online, working with clients everywhere.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact">
+        <div class="contact__intro">
+          <h2 id="contact-title" class="display">Tell us what you&rsquo;re making</h2>
+          <p>Share a few details and we&rsquo;ll reply within two working days with questions, a rough timeline and a price range.</p>
+          <p>Prefer email? Write to <a href="mailto:hello@inkandart.studio">hello@inkandart.studio</a>.</p>
+        </div>
+
+        <form class="sticker contact__form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="c-name">Your name</label>
+            <input id="c-name" name="name" type="text" autocomplete="name" required>
+            <p class="error" id="c-name-err"></p>
+          </div>
+          <div class="field">
+            <label for="c-email">Email address</label>
+            <input id="c-email" name="email" type="email" autocomplete="email" required>
+            <p class="error" id="c-email-err"></p>
+          </div>
+          <div class="field">
+            <label for="c-type">What do you need?</label>
+            <select id="c-type" name="type" required>
+              <option value="">Choose one</option>
+              <option>Illustration</option>
+              <option>Graphic design</option>
+              <option>Web development</option>
+              <option>A mix of these</option>
+            </select>
+            <p class="error" id="c-type-err"></p>
+          </div>
+          <div class="field">
+            <label for="c-msg">About the project</label>
+            <textarea id="c-msg" name="message" rows="5" required></textarea>
+            <p class="error" id="c-msg-err"></p>
+          </div>
+          <button class="btn" type="submit">Send message</button>
+          <p class="form-msg" id="contact-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer__grid">
+      <a class="footer__logo" href="#top" aria-label="Ink &amp; Art, back to top">
+        <img src="assets/logo-crop.png" alt="Ink &amp; Art" width="148" height="115">
+      </a>
+      <nav aria-label="Footer">
+        <ul class="footer__links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="footer__small">&copy; <span id="year">2026</span> Ink &amp; Art. All illustrations and designs shown are samples.</p>
+    </div>
+  </footer>
+
+  <!-- Detail dialog (projects and posts) -->
+  <dialog class="detail" id="detail" aria-labelledby="detail-title">
+    <form method="dialog" class="detail__close"><button class="btn btn--small btn--ghost" aria-label="Close">Close</button></form>
+    <div class="detail__art" id="detail-art"></div>
+    <div class="detail__body">
+      <p class="detail__meta" id="detail-meta"></p>
+      <h2 class="display" id="detail-title"></h2>
+      <p class="detail__role" id="detail-role"></p>
+      <p id="detail-text"></p>
+      <a class="btn" id="detail-cta" href="#contact">Start a similar project</a>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
