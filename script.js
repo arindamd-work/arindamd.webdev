@@ -107,7 +107,22 @@
     input.addEventListener('input', () => { if (input.hasAttribute('aria-invalid')) setError(input, rules[id](input.value)); });
   });
 
-  form.addEventListener('submit', (e) => {
+  // Send JSON to a backend route. Resolves to { ok, data }; never throws on network errors.
+  const post = async (url, payload) => {
+    try {
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      const data = await res.json().catch(() => ({}));
+      return { ok: res.ok, data };
+    } catch {
+      return { ok: false, data: { error: 'No connection. Check your internet and try again.' } };
+    }
+  };
+
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
     msg.textContent = '';
     let firstBad = null;
@@ -117,17 +132,32 @@
     });
     if (firstBad) { firstBad.focus(); msg.textContent = 'Fix the highlighted fields and send again.'; return; }
 
-    // Front end only: connect this to your form service or backend here.
+    const submit = $('button[type="submit"]', form);
     const first = $('#c-name').value.trim().split(/\s+/)[0];
-    msg.textContent = `Thanks, ${first}. We'll reply within two working days.`;
-    form.reset();
+    submit.disabled = true;
+    msg.textContent = 'Sending\u2026';
+
+    const { ok, data } = await post('/api/contact', {
+      name: $('#c-name').value,
+      email: $('#c-email').value,
+      type: $('#c-type').value,
+      message: $('#c-msg').value
+    });
+    submit.disabled = false;
+
+    if (ok) {
+      msg.textContent = `Thanks, ${first}. We'll reply within two working days.`;
+      form.reset();
+    } else {
+      msg.textContent = data.error || 'Something went wrong. Try again in a minute.';
+    }
   });
 
   /* ---------- Newsletter ---------- */
   const news = $('#newsletter');
   const newsInput = $('#news-email');
   const newsMsg = $('#news-msg');
-  news.addEventListener('submit', (e) => {
+  news.addEventListener('submit', async (e) => {
     e.preventDefault();
     const v = newsInput.value.trim();
     if (!emailOk(v)) {
@@ -137,7 +167,18 @@
       return;
     }
     newsInput.removeAttribute('aria-invalid');
-    newsMsg.textContent = 'Subscribed. Watch your inbox for the next post.';
-    news.reset();
+
+    const submit = $('button[type="submit"]', news);
+    submit.disabled = true;
+    newsMsg.textContent = 'Subscribing\u2026';
+    const { ok, data } = await post('/api/subscribe', { email: v });
+    submit.disabled = false;
+
+    if (ok) {
+      newsMsg.textContent = 'Subscribed. Watch your inbox for the next post.';
+      news.reset();
+    } else {
+      newsMsg.textContent = data.error || 'Something went wrong. Try again in a minute.';
+    }
   });
 })();
